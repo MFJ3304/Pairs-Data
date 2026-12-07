@@ -1,7 +1,10 @@
 import yfinance as yf
 import pandas as pd
 
-tickers = ["PEP", "KO", "CVX", "XOM", "MA", "V"]
+tickers = ["PEP", "KO", "CVX", "XOM", "MA", "V",
+           "HD", "LOW", "UPS", "FDX", "GOOGL", "GOOG",
+           "SHEL", "BP", "JPM", "BAC", "GS", "MS",
+           "MCD", "YUM", "PG", "CL", "CAT", "DE"]
 
 # --- Prices ---
 data = yf.download(tickers, period="3y", auto_adjust=True, progress=False)["Close"]
